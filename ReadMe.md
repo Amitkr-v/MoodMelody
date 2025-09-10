@@ -10,7 +10,7 @@
 
 ## 📌 Project Name
 
-**Musical Mind**  
+**Mood Melody**  
 > “Because music speaks what the heart feels.”
 
 ---
